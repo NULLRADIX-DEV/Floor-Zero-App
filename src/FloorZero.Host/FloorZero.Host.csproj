@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <AssemblyName>floorzero</AssemblyName>
+    <RootNamespace>FloorZero.Host</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../FloorZero.Core/FloorZero.Core.csproj" />
+    <ProjectReference Include="../FloorZero.Data/FloorZero.Data.csproj" />
+    <ProjectReference Include="../FloorZero.Engine/FloorZero.Engine.csproj" />
+    <ProjectReference Include="../FloorZero.Guard/FloorZero.Guard.csproj" />
+    <ProjectReference Include="../FloorZero.PowerShell/FloorZero.PowerShell.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="FloorZero.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="../../web/dist/**" Link="wwwroot/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="../../web/src/radio/stations.json" LogicalName="stations.json" />
+  </ItemGroup>
+</Project>

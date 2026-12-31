@@ -1,0 +1,75 @@
+:root {
+  --void: #0c0c0d;
+  --surface: #131315;
+  --line: #242428;
+  --far: #46464b;
+  --mid: #84848b;
+  --near: #fafafb;
+  --soft: color-mix(in oklab, var(--near) 68%, var(--void));
+  --glass: rgba(12, 12, 13, 0.92);
+  --edge: color-mix(in oklab, var(--near) 20%, transparent);
+  --press: color-mix(in oklab, var(--near) 88%, var(--void));
+  --dim: color-mix(in oklab, var(--void) 72%, transparent);
+  --tint: color-mix(in oklab, currentColor 8%, transparent);
+  --rule: color-mix(in oklab, currentColor 20%, transparent);
+
+  --font-text: 'Inter Variable', system-ui, sans-serif;
+  --font-head: 'Roboto Flex Variable', system-ui, sans-serif;
+  --font-room: 'Space Grotesk Variable', system-ui, sans-serif;
+  --font-code: ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace;
+
+  --text-11: 11px;
+  --text-12: 12px;
+  --text-13: 13px;
+  --text-14: 14px;
+  --text-20: 20px;
+  --text-26: 26px;
+  --text-30: 30px;
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-12: 12px;
+  --radius-40: 40px;
+
+  --head: 64px;
+  --dock: 372px;
+  --dock-wide: 760px;
+  --sheet: 340px;
+  --sheet-wide: 640px;
+  --margin: 24px;
+  --sheet-top: 100px;
+  --foot: 100px;
+  --control: 36px;
+  --field: 44px;
+  --box: 14px;
+  --bubble: 9px 14px;
+
+  --move-quick: 200ms;
+  --move: 420ms;
+  --move-slow: 900ms;
+  --ease: cubic-bezier(0.2, 1, 0.3, 1);
+  --guard: 500ms;
+  --loading-wait: 900ms;
+
+  --layer-stage: 0;
+  --layer-shade: 1;
+  --layer-foot: 2;
+  --layer-head: 3;
+  --layer-dock: 4;
+  --layer-sheet: 5;
+  --layer-flights: 6;
+  --layer-strip: 7;
+}
+
+:root[data-motion='off'] {
+  --move-quick: 0ms;
+  --move: 0ms;
+  --move-slow: 0ms;
+}

@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="../recordings/**/*.jsonl" Link="recordings/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Corpus/*.tsv" Link="corpus/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="xunit.v3.mtp-off" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/FloorZero.Core/FloorZero.Core.csproj" />
+    <ProjectReference Include="../../src/FloorZero.Data/FloorZero.Data.csproj" />
+    <ProjectReference Include="../../src/FloorZero.Engine/FloorZero.Engine.csproj" />
+    <ProjectReference Include="../../src/FloorZero.Guard/FloorZero.Guard.csproj" />
+    <ProjectReference Include="../../src/FloorZero.Host/FloorZero.Host.csproj" />
+    <ProjectReference Include="../../src/FloorZero.PowerShell/FloorZero.PowerShell.csproj" />
+    <ProjectReference Include="../FloorZero.FakeClaude/FloorZero.FakeClaude.csproj" />
+    <ProjectReference Include="../FloorZero.FakeReader/FloorZero.FakeReader.csproj" />
+    <ProjectReference Include="../FloorZero.OutboxHost/FloorZero.OutboxHost.csproj" />
+    <ProjectReference Include="../FloorZero.SessionHost/FloorZero.SessionHost.csproj" />
+    <ProjectReference Include="../../tools/FloorZero.WebTypes/FloorZero.WebTypes.csproj" />
+  </ItemGroup>
+</Project>

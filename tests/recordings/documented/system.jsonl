@@ -1,0 +1,5 @@
+{"type":"system","subtype":"init","uuid":"00000000-0000-4000-8000-000000000001","session_id":"session-1","apiKeySource":"none","claude_code_version":"2.1.349","cwd":"/work/office","tools":["Read","Edit","Bash"],"mcp_servers":[{"name":"office","status":"connected"}],"model":"haiku","permissionMode":"default","slash_commands":["compact"],"skills":[],"capabilities":["interrupt_receipt_v1","interrupt_cancel_queued_v1"],"output_style":"default","plugins":[]}
+{"type":"system","subtype":"api_retry","attempt":1,"max_retries":3,"retry_delay_ms":1000,"error_status":529,"error":"overloaded","uuid":"00000000-0000-4000-8000-000000000002","session_id":"session-1"}
+{"type":"system","subtype":"status","status":"compacting","uuid":"00000000-0000-4000-8000-000000000003","session_id":"session-1"}
+{"type":"system","subtype":"status","status":null,"uuid":"00000000-0000-4000-8000-000000000005","session_id":"session-1"}
+{"type":"system","subtype":"permission_denied","tool_name":"Bash","tool_use_id":"toolu-3","message":"Denied by rule","uuid":"00000000-0000-4000-8000-000000000004","session_id":"session-1"}

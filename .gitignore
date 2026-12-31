@@ -1,0 +1,11 @@
+bin/
+obj/
+.artifacts/
+.vs/
+*.user
+TestResults/
+web/node_modules/
+web/dist/
+web/src/api/types.gen.ts
+.vitest/
+web/tests/looks/**/*-win32.png

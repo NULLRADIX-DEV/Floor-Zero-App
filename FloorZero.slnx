@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FloorZero.Core/FloorZero.Core.csproj" />
+    <Project Path="src/FloorZero.Data/FloorZero.Data.csproj" />
+    <Project Path="src/FloorZero.Engine/FloorZero.Engine.csproj" />
+    <Project Path="src/FloorZero.Guard/FloorZero.Guard.csproj" />
+    <Project Path="src/FloorZero.Host/FloorZero.Host.csproj" />
+    <Project Path="src/FloorZero.PowerShell/FloorZero.PowerShell.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FloorZero.FakeClaude/FloorZero.FakeClaude.csproj" />
+    <Project Path="tests/FloorZero.FakeReader/FloorZero.FakeReader.csproj" />
+    <Project Path="tests/FloorZero.OutboxHost/FloorZero.OutboxHost.csproj" />
+    <Project Path="tests/FloorZero.SessionHost/FloorZero.SessionHost.csproj" />
+    <Project Path="tests/FloorZero.Tests/FloorZero.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/FloorZero.WebTypes/FloorZero.WebTypes.csproj" />
+  </Folder>
+</Solution>

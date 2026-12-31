@@ -1,0 +1,28 @@
+export type PoseId =
+  | 'type'
+  | 'read'
+  | 'rest'
+  | 'think'
+  | 'lean'
+  | 'hand'
+  | 'talk'
+  | 'talkSeated'
+  | 'sofa'
+  | 'stand'
+  | 'draw'
+  | 'search'
+  | 'watch'
+  | 'pingPong'
+  | 'play'
+  | 'box'
+  | 'stretch'
+  | 'hold'
+  | 'reach'
+  | 'cheer'
+  | 'cheerSeated'
+  | 'slump'
+  | 'slumpStanding'
+  | 'wave'
+  | 'dance';
+
+export type Pose = Float32Array;

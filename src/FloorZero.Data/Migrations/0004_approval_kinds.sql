@@ -1,0 +1,1 @@
+ALTER TABLE approvals ADD COLUMN IF NOT EXISTS kinds JSON NULL AFTER summary;

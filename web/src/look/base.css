@@ -1,0 +1,203 @@
+@import './tokens.css';
+@import './fonts.css';
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--void);
+  color: var(--near);
+  font: 400 var(--text-14) / 1.5 var(--font-text);
+}
+
+button,
+input,
+select,
+textarea {
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+::placeholder {
+  color: var(--mid);
+  opacity: 1;
+}
+
+:focus-visible {
+  outline: 1px solid var(--near);
+  outline-offset: 3px;
+}
+
+/* see frame/ring.ts */
+h2[data-quiet]:focus-visible {
+  outline: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-head);
+  font-variation-settings:
+    'wght' 640,
+    'wdth' 88;
+  letter-spacing: -0.02em;
+}
+
+h1,
+h2 {
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: var(--text-20);
+}
+
+h3 {
+  font-size: var(--text-14);
+}
+
+code,
+pre {
+  font-family: var(--font-code);
+  font-weight: 350;
+  font-size: var(--text-12);
+}
+
+pre {
+  max-width: 100%;
+  padding: var(--space-12);
+  overflow: auto;
+  border-radius: var(--radius-6);
+  background: var(--tint);
+}
+
+.caption {
+  color: var(--soft);
+  font-size: var(--text-13);
+  overflow-wrap: anywhere;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  min-height: var(--field);
+  border: 1px solid var(--line);
+  border-radius: calc(var(--field) / 2);
+  background: var(--void);
+}
+
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+dialog {
+  margin: auto;
+  padding: var(--space-20);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-12);
+  background: var(--void);
+  color: inherit;
+}
+
+dialog,
+dialog::backdrop,
+[popover] {
+  opacity: 0;
+  transition:
+    opacity var(--move) var(--ease),
+    translate var(--move) var(--ease),
+    display var(--move) var(--ease) allow-discrete,
+    overlay var(--move) var(--ease) allow-discrete;
+}
+
+dialog::backdrop {
+  background: var(--dim);
+}
+
+dialog,
+[popover] {
+  translate: 0 var(--space-8);
+}
+
+dialog[open],
+dialog[open]::backdrop,
+[popover]:popover-open {
+  opacity: 1;
+  translate: 0;
+}
+
+@starting-style {
+  dialog[open],
+  dialog[open]::backdrop,
+  [popover]:popover-open {
+    opacity: 0;
+  }
+
+  dialog[open],
+  [popover]:popover-open {
+    translate: 0 var(--space-8);
+  }
+}
+
+.number {
+  font-family: var(--font-head);
+  font-variation-settings:
+    'wght' 640,
+    'wdth' 78;
+  font-variant-numeric: tabular-nums;
+}
+
+.shade {
+  position: fixed;
+  z-index: var(--layer-shade);
+  inset: 0;
+  pointer-events: none;
+}
+
+.shade {
+  background:
+    radial-gradient(
+      ellipse at 50% 52%,
+      transparent 52%,
+      color-mix(in oklab, var(--void) 62%, transparent) 100%
+    ),
+    linear-gradient(var(--dim), transparent 110px),
+    linear-gradient(
+      transparent calc(100% - 220px),
+      color-mix(in oklab, var(--void) 45%, transparent) calc(100% - 100px),
+      color-mix(in oklab, var(--void) 82%, transparent)
+    );
+}

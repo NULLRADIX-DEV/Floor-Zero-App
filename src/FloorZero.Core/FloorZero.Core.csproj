@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="FloorZero.Engine" />
+    <InternalsVisibleTo Include="FloorZero.PowerShell" />
+    <InternalsVisibleTo Include="FloorZero.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Firm/Roles/*.md" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>
